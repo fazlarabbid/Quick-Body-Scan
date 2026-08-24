@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif-en: 'Fraunces', 'Lora', serif;
+  --font-sans-en: 'Manrope', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --font-bangla-headline: 'Hind Siliguri', 'Manrope', sans-serif;
+  --font-bangla-body: 'Noto Serif Bengali', 'Lora', serif;
+
+  --font-serif: var(--font-serif-en);
+  --font-sans: var(--font-sans-en);
+  --font-body: var(--font-sans-en);
+
+  --color-bg: #FAF8F3;
+  --color-surface: #FFFFFF;
+  --color-primary: #2F3B24;
+  --color-primary-hover: #242E1C;
+  --color-sage: #B9CBB0;
+  --color-sage-soft: #EFF4ED;
+  --color-text-primary: #22231F;
+  --color-text-secondary: #686963;
+  --color-border: #EAE6DC;
+  --color-status-good: #3D5A32;
+  --color-status-caution: #B47A22;
+  --color-status-attention: #C25745;
+  --shadow-subtle: 0 1px 3px rgba(34, 35, 31, 0.04), 0 1px 2px rgba(34, 35, 31, 0.03);
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  line-height: 1.6;
+}
+
+/* English / Default Editorial Headlines */
+h1, h2,
+.font-serif-brand,
+.font-editorial-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Default H3-H6 & UI Controls */
+h3, h4, h5, h6,
+button, 
+input, 
+select, 
+textarea, 
+.nav-link, 
+.step-indicator, 
+.card-content, 
+.badge-text,
+.ui-label {
+  font-family: var(--font-sans);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* ========================================================================= */
+/* BANGLA TYPOGRAPHY SYSTEM                                                 */
+/* 1. Headlines & Sub-Headlines  --> 'Hind Siliguri' (Google Fonts)          */
+/* 2. Descriptions & Body Copy   --> 'Noto Serif Bengali' (Google Fonts)     */
+/* ========================================================================= */
+
+:lang(bn), [lang="bn"], .font-bangla {
+  font-family: var(--font-bangla-body);
+  line-height: 1.72;
+}
+
+/* Bangla Headlines & Sub-Headlines: Hind Siliguri */
+:lang(bn) h1, [lang="bn"] h1,
+:lang(bn) h2, [lang="bn"] h2,
+:lang(bn) h3, [lang="bn"] h3,
+:lang(bn) h4, [lang="bn"] h4,
+:lang(bn) h5, [lang="bn"] h5,
+:lang(bn) h6, [lang="bn"] h6,
+:lang(bn) .font-serif-brand, [lang="bn"] .font-serif-brand,
+:lang(bn) .font-editorial-heading, [lang="bn"] .font-editorial-heading,
+:lang(bn) .font-headline, [lang="bn"] .font-headline,
+:lang(bn) .sub-headline, [lang="bn"] .sub-headline,
+.font-bangla-headline,
+.font-bangla-title {
+  font-family: var(--font-bangla-headline) !important;
+  letter-spacing: 0em;
+  font-style: normal !important;
+}
+
+/* Bangla Descriptions, Paragraphs, Lists & Body Text: Noto Serif Bengali */
+:lang(bn) p, [lang="bn"] p,
+:lang(bn) .text-desc, [lang="bn"] .text-desc,
+:lang(bn) .description, [lang="bn"] .description,
+:lang(bn) li, [lang="bn"] li,
+:lang(bn) blockquote, [lang="bn"] blockquote,
+:lang(bn) span.text-description, [lang="bn"] span.text-description,
+.font-bangla-body,
+.font-bangla-desc {
+  font-family: var(--font-bangla-body);
+  line-height: 1.75;
+}
+
+/* Bangla Interactive Controls & Badges: Hind Siliguri */
+:lang(bn) button, [lang="bn"] button,
+:lang(bn) input, [lang="bn"] input,
+:lang(bn) select, [lang="bn"] select,
+:lang(bn) textarea, [lang="bn"] textarea,
+:lang(bn) .badge-text, [lang="bn"] .badge-text,
+:lang(bn) .step-indicator, [lang="bn"] .step-indicator,
+:lang(bn) .nav-link, [lang="bn"] .nav-link {
+  font-family: var(--font-bangla-headline);
+}
+
+/* Reusable Warm Minimal Tokens */
+.warm-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-subtle);
+}
+
+.warm-card-flat {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.warm-btn-primary {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  border-radius: 16px;
+  font-weight: 600;
+  transition: all 0.15s ease-in-out;
+}
+.warm-btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+/* Print Styles & A4 Page Setup */
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #22231F !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Quick Body Scan",
+  "description": "A private, in-browser Quick Body Scan and 5-page Personalized Wellness & Longevity Report generator in English and Bangla.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
